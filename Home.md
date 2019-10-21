@@ -1,0 +1,7 @@
+Qiita記事のためのRailsアプリ
+ブランチと記事の対応は下記の通り
+
+# Rails newからproductionモードで動くようになるまで
+rails_in_production
+
+https://qiita.com/ham0215/items/c0f9a4a0897d805cf886
