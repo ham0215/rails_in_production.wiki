@@ -5,3 +5,8 @@ Qiita記事のためのRailsアプリ
 rails_in_production
 
 https://qiita.com/ham0215/items/c0f9a4a0897d805cf886
+
+# FactoryBotでアソシエーションありのモデルを生成する時に気をつけないとN+1が発生する
+rspec_n1
+
+https://qiita.com/ham0215/items/2943511a4336a77a6aed
