@@ -10,3 +10,7 @@ https://qiita.com/ham0215/items/c0f9a4a0897d805cf886
 rspec_n1
 
 https://qiita.com/ham0215/items/2943511a4336a77a6aed
+
+# FactoryBotで高速に大量データを作る方法
+mass_data_with_factory_bot
+
