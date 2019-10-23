@@ -15,3 +15,6 @@ https://qiita.com/ham0215/items/2943511a4336a77a6aed
 mass_data_with_factory_bot
 
 https://qiita.com/ham0215/items/dad6f5d3d63bd498d999
+
+# Rails6で追加されたinsert_allとimport(とその他)のパフォーマンス検証
+import_vs_insert_all
