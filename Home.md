@@ -14,3 +14,4 @@ https://qiita.com/ham0215/items/2943511a4336a77a6aed
 # FactoryBotで高速に大量データを作る方法
 mass_data_with_factory_bot
 
+https://qiita.com/ham0215/items/dad6f5d3d63bd498d999
