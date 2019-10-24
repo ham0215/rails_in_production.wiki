@@ -18,3 +18,5 @@ https://qiita.com/ham0215/items/dad6f5d3d63bd498d999
 
 # Rails6で追加されたinsert_allとimport(とその他)のパフォーマンス検証
 import_vs_insert_all
+
+https://qiita.com/ham0215/items/d307a242995d440d854f
