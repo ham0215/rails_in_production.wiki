@@ -20,3 +20,6 @@ https://qiita.com/ham0215/items/dad6f5d3d63bd498d999
 import_vs_insert_all
 
 https://qiita.com/ham0215/items/d307a242995d440d854f
+
+# Gemにモンキーパッチを当てるサンプル
+monkey_patch
